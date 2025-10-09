@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Generador de Cartas 4x4</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+  <!-- Pantalla de Presentación -->
+  <div id="pantallaPresentacion">
+    <h1>Bienvenido al Generador de Cartas de Lotería</h1>
+    <p>Esta página te permite generar cartas aleatorias o personalizar tus propias cartas de lotería.</p>
+    <div class="presentacionImagenes">
+      <img src="imagenes/01.jpg" alt="Ejemplo carta">
+      <img src="imagenes/02.jpg" alt="Ejemplo carta">
+    </div>
+    <br>
+    <button id="btnIrAleatorio">Generador Aleatorio</button>
+    <button id="btnIrManual">Generador Manual</button>
+  </div>
+
+  <!-- Sección Aleatorio -->
+  <div id="seccionAleatorio" style="display:none;">
+    <h2>Generador de Juego de 4 Cartas de Lotería Aleatorio</h2>
+    <label for="textoLote">Nombre del Juego de Cartas:</label>
+    <input type="text" id="textoLote" placeholder="Escribe tu texto aquí"><br><br>
+    <button id="btnGenerar">Generar nuevas cartas</button>
+    <button id="btnColores">Mostrar/Ocultar colores</button>
+    <button id="btnExportar">Guardar cartas</button>
+    <button id="btnExportarIndividual">Guardar cartas individualmente</button>
+    <button id="btnVolverInicioAleatorio">Volver al inicio</button>
+    <div class="contenedor" id="cartas"></div>
+  </div>
+
+  <!-- Sección Manual -->
+  <div id="seccionManual" style="display:none;">
+    <h2>Generador de Cartas de Lotería Manual</h2>
+    <button id="btnAgregarCartaManual">Agregar carta</button>
+    <button id="btnEliminarCartaManual">Eliminar carta</button>
+    <button id="btnGenerarCartaManual">Generar carta</button>
+    <button id="btnExportarManual">Guardar cartas individualmente</button>
+    <button id="btnVolverInicioManual">Volver al inicio</button>
+    <div id="manualInputsContainer" class="contenedor"></div>
+    <div id="cartasManuales" class="contenedor"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
